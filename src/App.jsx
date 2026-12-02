@@ -283,6 +283,67 @@ function HomePage() {
         </div>
       </section>
 
+      {/* Gallery Preview */}
+      <section className="gallery-section" id="gallery-preview">
+        <div className="gallery-container">
+          <div className="gallery-heading">
+            <p className="eyebrow">A GLIMPSE OF ROO HEAVEN</p>
+            <h2>See the villas, garden and views</h2>
+            <p>
+              Explore peaceful interiors, green surroundings and the beautiful
+              landscape of Haputale.
+            </p>
+          </div>
+
+          <div className="home-gallery-grid">
+            <article className="home-gallery-card">
+              <div className="home-gallery-image">
+                <img
+                  src={smallGardenPhoto}
+                  alt="Garden at the Small Villa"
+                />
+              </div>
+              <div className="home-gallery-caption">
+                <h3>Garden & Villa Life</h3>
+                <p>Quiet outdoor spaces made for slow, relaxed stays.</p>
+              </div>
+            </article>
+
+            <article className="home-gallery-card">
+              <div className="home-gallery-image">
+                <img
+                  src={largeLivingRoomPhoto}
+                  alt="Living area in the Large Villa"
+                />
+              </div>
+              <div className="home-gallery-caption">
+                <h3>Comfortable Interiors</h3>
+                <p>Warm, spacious rooms for couples, families and groups.</p>
+              </div>
+            </article>
+
+            <article className="home-gallery-card">
+              <div className="home-gallery-image">
+                <img
+                  src={viewpointPhoto}
+                  alt="View near Haputale"
+                />
+              </div>
+              <div className="home-gallery-caption">
+                <h3>Views of Haputale</h3>
+                <p>Mountain scenery and fresh air surrounding the villas.</p>
+              </div>
+            </article>
+          </div>
+
+          <div className="gallery-section-action">
+            <Link to="/gallery" className="primary-button">
+              View Full Gallery
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Location Map */}
       <LocationMap />
 
