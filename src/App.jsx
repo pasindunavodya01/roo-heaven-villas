@@ -19,6 +19,8 @@ import smallGardenPhoto from './assets/large villa/triple bed bedroom.jpg'
 import largeVillaPhoto from './assets/large villa/double bed bedroom.jpg'
 import largeLivingRoomPhoto from './assets/large villa/open bedroom.jpg'
 import viewpointPhoto from './assets/viewpoint/viewpoint.jpg'
+import smallBedroomPhoto from './assets/small villa/garden.jpg'  
+import viewpointPhoto2 from './assets/small villa/view.jpg'
 
 const heroSlides = [
   { image: viewPhoto, label: 'Mountain views' },
@@ -299,7 +301,7 @@ function HomePage() {
             <article className="home-gallery-card">
               <div className="home-gallery-image">
                 <img
-                  src={smallGardenPhoto}
+                  src={smallBedroomPhoto}
                   alt="Garden at the Small Villa"
                 />
               </div>
@@ -325,7 +327,7 @@ function HomePage() {
             <article className="home-gallery-card">
               <div className="home-gallery-image">
                 <img
-                  src={viewpointPhoto}
+                  src={viewpointPhoto2}
                   alt="View near Haputale"
                 />
               </div>
