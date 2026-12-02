@@ -1,4 +1,3 @@
-
 import smallBedroom from '../assets/small villa/bedroom.jpg'
 import smallGarden from '../assets/small villa/garden.jpg'
 import smallLiving from '../assets/small villa/living area.jpg'
@@ -84,7 +83,7 @@ function Gallery() {
       <section className="gallery-category">
         <div className="gallery-category-heading">
           <p className="eyebrow">A COSY PRIVATE ESCAPE</p>
-          <h2>Small Villa</h2>
+          <h2>Misty Nest</h2>
           <p>Take a look inside our cosy one-bedroom villa for up to two guests.</p>
         </div>
 
@@ -94,7 +93,7 @@ function Gallery() {
       <section className="gallery-category gallery-category-alt">
         <div className="gallery-category-heading">
           <p className="eyebrow">SPACE FOR FAMILY & FRIENDS</p>
-          <h2>Large Villa</h2>
+          <h2>Misty Ridge</h2>
           <p>Discover the three-bedroom villa, available only as a whole-villa booking.</p>
         </div>
 

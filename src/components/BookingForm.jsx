@@ -3,7 +3,7 @@ import { useState } from 'react'
 function BookingForm() {
   const [name, setName] = useState('')
   const [country, setCountry] = useState('')
-  const [villa, setVilla] = useState('Small Villa')
+  const [villa, setVilla] = useState('Misty Nest')
   const [guests, setGuests] = useState('2')
   const [checkIn, setCheckIn] = useState('')
   const [checkOut, setCheckOut] = useState('')
@@ -16,16 +16,16 @@ function BookingForm() {
   ].join('-')
 
   const maxGuests = {
-    'Small Villa': 2,
-    'Large Villa': 10,
+    'Misty Nest': 2,
+    'Misty Ridge': 10,
     'Both Villas': 12
   }[villa]
 
   function handleVillaChange(event) {
     const selectedVilla = event.target.value
     const selectedMaxGuests = {
-      'Small Villa': 2,
-      'Large Villa': 10,
+      'Misty Nest': 2,
+      'Misty Ridge': 10,
       'Both Villas': 12
     }[selectedVilla]
     setVilla(selectedVilla)
@@ -53,7 +53,7 @@ I would like to make a booking inquiry.
 Name: ${name}
 Country: ${country}
 Villa: ${villa}
-${villa === 'Large Villa' ? 'Booking type: Entire three-bedroom villa (not individual rooms)\n' : ''}
+${villa === 'Misty Ridge' ? 'Booking type: Entire three-bedroom villa (not individual rooms)\n' : ''}
 ${villa === 'Both Villas' ? 'Booking type: Both villas booked together\n' : ''}
 Number of guests: ${guests}
 Check-in date: ${checkIn}
@@ -113,11 +113,11 @@ Please share the availability and rates. Thank you!
               value={villa}
               onChange={handleVillaChange}
             >
-              <option value="Small Villa">Small Villa</option>
-              <option value="Large Villa">Large Villa — 3 bedrooms, whole villa</option>
+              <option value="Misty Nest">Misty Nest</option>
+              <option value="Misty Ridge">Misty Ridge — 3 bedrooms, whole villa</option>
               <option value="Both Villas">Both Villas — booked together</option>
             </select>
-            {villa === 'Large Villa' && (
+            {villa === 'Misty Ridge' && (
               <small>The entire villa is booked together; individual rooms are not available.</small>
             )}
             {villa === 'Both Villas' && (

@@ -1,4 +1,3 @@
-
 import bedroom from '../assets/small villa/bedroom.jpg'
 import garden from '../assets/small villa/garden.jpg'
 import livingArea from '../assets/small villa/living area.jpg'
@@ -31,7 +30,7 @@ function SmallVilla() {
       </section>
 
       <section className="detail-intro">
-        <p className="eyebrow">THE SMALL VILLA</p>
+        <p className="eyebrow">MISTY NEST</p>
         <h2>Your own peaceful corner<br />of paradise.</h2>
         <p>
           Escape the everyday and enjoy a relaxing stay in our
@@ -95,7 +94,7 @@ function SmallVilla() {
         <div className="section-heading">
           <p className="eyebrow">A GLIMPSE OF YOUR STAY</p>
           <h2>Villa Gallery</h2>
-          <p>Discover the spaces and surroundings of our Small Villa.</p>
+          <p>Discover the spaces and surroundings of Misty Nest.</p>
         </div>
 
         <div className="villa-photo-grid">
