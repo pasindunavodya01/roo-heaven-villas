@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
 
 /* =================================
@@ -868,32 +867,977 @@ a {
 
 @media (max-width: 768px) {
   .navbar {
-    min-height: auto;
-    padding: 22px 5%;
-    flex-wrap: wrap;
-    gap: 20px;
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+    padding: 11px 9px;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid #82917c;
+    border-radius: 4px;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    border-radius: 2px;
+    background: #344638;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+
+  .menu-toggle.is-open span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+  }
+
+  .menu-toggle.is-open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle.is-open span:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
   }
 
   .navbar nav {
-    order: 3;
+    display: none;
+    position: absolute;
+    z-index: 20;
+    top: 100%;
+    left: 0;
     width: 100%;
-    overflow-x: auto;
-    gap: 20px;
-    padding-bottom: 5px;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
+    padding: 18px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    overflow: visible;
+    background: #faf8f2;
+    border-top: 1px solid #e3e1d8;
+    box-shadow: 0 12px 24px rgba(52, 70, 56, 0.12);
   }
 
-  .navbar nav::-webkit-scrollbar {
-    display: none;
+  .navbar nav.is-open {
+    display: flex;
   }
 
   .navbar nav a {
-    white-space: nowrap;
+    width: 100%;
+    padding: 13px 0;
+    border-bottom: 1px solid #ece9df;
+  }
+
+  .navbar nav a:last-child {
+    border-bottom: 0;
+  }
+
+  .navbar .nav-button {
+    display: none;
+  }
+
+  .hero {
+    min-height: 540px;
+    padding: 60px 7%;
+  }
+
+  .hero h1 {
+    font-size: clamp(43px, 10vw, 60px);
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .hero-note {
+    left: 7%;
+    right: auto;
+    font-size: 8px;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .intro,
+  .detail-intro {
+    padding: 70px 7%;
+  }
+
+  .villas,
+  .detail-facilities,
+  .large-facilities,
+  .detail-gallery {
+    padding: 65px 6%;
+  }
+
+  .villa-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .villa-card-image {
+    height: 260px;
+  }
+
+  .villa-placeholder {
+    height: 260px;
+  }
+
+  .villa-info {
+    padding: 25px;
+  }
+
+  .villa-info > p {
+    min-height: 0;
+  }
+
+  .booking {
+    padding: 75px 20px;
+  }
+
+  .footer {
+    padding: 55px 7% 25px;
+  }
+
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 25px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    line-height: 1.8;
+  }
+
+  .detail-hero {
+    min-height: 460px;
+    padding: 60px 7%;
+  }
+
+  .detail-hero h1 {
+    font-size: clamp(43px, 10vw, 60px);
+  }
+
+  .detail-intro {
+    padding: 75px 25px;
+  }
+
+  .facility-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .facility-card {
+    padding: 25px 20px;
+  }
+
+  .garden-section {
+    min-height: 350px;
+  }
+
+  .gallery-placeholder {
+    min-height: 240px;
+  }
+
+  .detail-booking {
+    padding: 75px 20px;
+  }
+
+  .villa-card-image {
+    height: 250px;
+  }
+
+  .home-viewpoint {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 65px 6%;
+  }
+
+  .home-viewpoint-image {
+    height: 350px;
+  }
+
+  .large-villa-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .large-villa-gallery .villa-photo img {
+    height: 180px;
+  }
+
+  .booking-form-section {
+    padding: 70px 18px;
+  }
+
+  .booking-form {
+    padding: 30px 22px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    bottom: 18px;
+    right: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .location-section {
+    padding: 70px 6%;
+  }
+
+  .location-map iframe {
+    height: 350px;
+  }
+
+  .booking-form-section {
+    padding: 70px 18px;
+  }
+
+  .booking-form {
+    padding: 25px 20px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 19px;
+    letter-spacing: 1.5px;
+  }
+
+  .logo span {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .navbar nav {
+    gap: 17px;
+  }
+
+  .navbar nav a {
+    font-size: 12px;
   }
 
   .nav-button {
-    padding: 11px 15px;
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 500px;
+    padding: 55px 6%;
+  }
+
+  .hero h1,
+  .detail-hero h1 {
+    font-size: 40px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-buttons a {
+    text-align: center;
+  }
+
+  .intro h2,
+  .section-heading h2,
+  .booking h2,
+  .detail-intro h2,
+  .detail-booking h2 {
+    font-size: 32px;
+  }
+
+  .villa-info {
+    padding: 22px;
+  }
+
+  .villa-info h3 {
+    font-size: 25px;
+  }
+
+  .villa-card-image {
+    height: 230px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-bottom {
+    font-size: 10px;
+  }
+
+  .booking-form-heading h2 {
+    font-size: 32px;
+  }
+
+  .booking-form {
+    padding: 25px 18px;
+  }
+
+  .large-villa-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .large-villa-gallery .villa-photo img {
+    height: 240px;
+  }
+
+  .guest-info {
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .guest-info span {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    right: 15px;
+    bottom: 15px;
+  }
+}
+
+/* =================================
+   ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Clearer calls to action and keyboard navigation */
+.hero {
+  color: #fff;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.hero-backdrop {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  animation: heroPhotoIn 800ms ease both;
+}
+
+.hero::before {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(20, 31, 23, 0.78), rgba(20, 31, 23, 0.2));
+  content: '';
+}
+
+.hero .eyebrow,
+.hero h1,
+.hero-description,
+.hero-note {
+  color: #fff;
+}
+
+.hero-content,
+.hero-note {
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+}
+
+.hero-note {
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
+}
+
+.hero-carousel-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: 30px;
+  position: relative;
+}
+
+.carousel-arrow,
+.carousel-pause,
+.carousel-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  min-height: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 50%;
+  background: rgba(22, 34, 25, 0.3);
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+
+.carousel-arrow {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.carousel-dot {
+  min-width: 30px;
+  min-height: 38px;
+  border: 0;
+  background: transparent;
+}
+
+.carousel-dot::before {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  content: '';
+}
+
+.carousel-dot.is-active::before {
+  width: 18px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.carousel-pause {
+  min-width: 58px;
+  padding: 0 10px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.carousel-arrow:hover,
+.carousel-pause:hover {
+  background: rgba(22, 34, 25, 0.7);
+}
+
+@keyframes heroPhotoIn {
+  from {
+    opacity: 0.5;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.secondary-button {
+  border-color: rgba(255, 255, 255, 0.8);
+  color: #fff;
+}
+
+.secondary-button:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.villa-type {
+  display: inline-block;
+  line-height: 1.6;
+  letter-spacing: 1.2px;
+}
+
+.villa-bottom {
+  gap: 16px;
+  line-height: 1.6;
+}
+
+.villa-bottom span {
+  font-weight: 600;
+}
+
+.whole-villa-note {
+  max-width: 650px;
+  margin: 28px auto 0;
+  padding: 16px 20px;
+  border-left: 3px solid #a77b4c;
+  background: #f0eee6;
+  color: #465749;
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.whole-villa-note strong {
+  color: #344638;
+}
+
+.form-group small {
+  line-height: 1.6;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #a77b4c;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .villa-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* =================================
+   LOCATION MAP SECTION
+================================= */
+
+.location-section {
+  padding: 100px 8%;
+  background: #faf8f2;
+}
+
+.location-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.location-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.location-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 400;
+  color: #344638;
+  margin: 15px 0;
+}
+
+.location-heading > p:last-child {
+  color: #788078;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.location-map {
+  overflow: hidden;
+  border-radius: 5px;
+  box-shadow: 0 8px 30px rgba(52, 70, 56, 0.08);
+}
+
+.location-map iframe {
+  display: block;
+  width: 100%;
+  height: 450px;
+}
+
+.map-link {
+  display: table;
+  margin: 30px auto 0;
+  padding: 14px 28px;
+  background: #526b57;
+  color: white;
+  font-size: 13px;
+  transition: background 0.3s ease;
+}
+
+.map-link:hover {
+  background: #344638;
+}
+
+/* =================================
+   HOMEPAGE PHOTO GALLERY
+================================= */
+
+.gallery-section {
+  padding: 100px 8%;
+  background: #f0eee6;
+}
+
+.gallery-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.gallery-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.gallery-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 400;
+  color: #344638;
+  margin: 15px 0;
+}
+
+.gallery-heading > p:last-child {
+  color: #788078;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.home-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px 22px;
+}
+
+.home-gallery-card {
+  background: #faf8f2;
+  overflow: hidden;
+}
+
+.home-gallery-image {
+  height: 270px;
+  overflow: hidden;
+}
+
+.home-gallery-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.home-gallery-card:hover .home-gallery-image img {
+  transform: scale(1.05);
+}
+
+.home-gallery-caption {
+  padding: 20px;
+}
+
+.home-gallery-caption h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 400;
+  color: #344638;
+  margin-bottom: 8px;
+}
+
+.home-gallery-caption p {
+  font-size: 12px;
+  color: #788078;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .gallery-section {
+    padding: 75px 6%;
+  }
+
+  .home-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .home-gallery-image {
+    height: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-section {
+    padding: 65px 6%;
+  }
+
+  .home-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .home-gallery-image {
+    height: 250px;
+  }
+}
+
+/* =================================
+   SEPARATE GALLERY PAGE
+================================= */
+
+.gallery-page {
+  background: #faf8f2;
+  min-height: 100vh;
+}
+
+.gallery-page-hero {
+  text-align: center;
+  padding: 100px 20px 85px;
+  background: #f0eee6;
+}
+
+.gallery-page-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(45px, 6vw, 65px);
+  font-weight: 400;
+  color: #344638;
+  margin: 15px 0;
+}
+
+.gallery-page-hero > p:last-child {
+  max-width: 550px;
+  margin: 0 auto;
+  color: #788078;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.gallery-category {
+  padding: 85px 8%;
+}
+
+.gallery-category-alt {
+  background: #f0eee6;
+}
+
+.gallery-category-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.gallery-category-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4vw, 45px);
+  font-weight: 400;
+  color: #344638;
+  margin: 12px 0;
+}
+
+.gallery-category-heading > p:last-child {
+  color: #788078;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.gallery-page-grid {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px 22px;
+}
+
+.gallery-page-card {
+  background: #fffefa;
+  overflow: hidden;
+}
+
+.gallery-page-image {
+  height: 270px;
+  overflow: hidden;
+}
+
+.gallery-page-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+/* Crop the top of the three viewpoint images
+   and focus on their lower portions */
+
+.gallery-page-image img.viewpoint-crop {
+  object-fit: cover;
+  object-position: center bottom;
+  transform: scale(1.4);
+  transform-origin: center bottom;
+}
+
+/* Hover effect for normal gallery images */
+
+.gallery-page-card:hover .gallery-page-image img {
+  transform: scale(1.04);
+}
+
+/* Preserve stronger zoom on viewpoint images */
+
+.gallery-page-card:hover .gallery-page-image img.viewpoint-crop {
+  transform: scale(1.45);
+}
+
+.gallery-page-card > p {
+  padding: 17px 18px;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  color: #344638;
+}
+
+@media (max-width: 768px) {
+  .gallery-page-hero {
+    padding: 75px 20px 65px;
+  }
+
+  .gallery-category {
+    padding: 65px 6%;
+  }
+
+  .gallery-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .gallery-page-image {
+    height: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-page-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .gallery-page-image {
+    height: 260px;
+  }
+}
+
+/* =================================
+   MENU TOGGLE
+================================= */
+
+.menu-toggle {
+  display: none;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  .large-villa-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .facility-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .villa-grid {
+    gap: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+    padding: 11px 9px;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid #82917c;
+    border-radius: 4px;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    border-radius: 2px;
+    background: #344638;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+
+  .menu-toggle.is-open span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+  }
+
+  .menu-toggle.is-open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle.is-open span:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
+  }
+
+  .navbar nav {
+    display: none;
+    position: absolute;
+    z-index: 20;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 18px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    overflow: visible;
+    background: #faf8f2;
+    border-top: 1px solid #e3e1d8;
+    box-shadow: 0 12px 24px rgba(52, 70, 56, 0.12);
+  }
+
+  .navbar nav.is-open {
+    display: flex;
+  }
+
+  .navbar nav a {
+    width: 100%;
+    padding: 13px 0;
+    border-bottom: 1px solid #ece9df;
+  }
+
+  .navbar nav a:last-child {
+    border-bottom: 0;
+  }
+
+  .navbar .nav-button {
+    display: none;
   }
 
   .hero {
