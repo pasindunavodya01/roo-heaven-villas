@@ -25,7 +25,7 @@ import viewpointPhoto2 from './assets/small villa/view.jpg'
 const heroSlides = [
   { image: viewPhoto, label: 'Mountain views' },
   { image: smallGardenPhoto, label: 'Triple Bed Bedroom' },
-  { image: largeVillaPhoto, label: 'Misty Ridge bedroom' },
+  { image: largeVillaPhoto, label: 'Large Villa bedroom' },
   { image: viewpointPhoto, label: 'Haputale viewpoint' },
   { image: largeLivingRoomPhoto, label: 'Open Bedroom' }
 ]
@@ -201,7 +201,7 @@ function HomePage() {
         <p>
           Choose a private one-bedroom villa for a quiet
           escape, or book our three-bedroom villa for your
-          whole group. Misty Ridge is always reserved
+          whole group. The Large Villa is always reserved
           as one complete villa, never room by room.
         </p>
       </section>
@@ -221,19 +221,19 @@ function HomePage() {
 
         <div className="villa-grid">
 
-          {/* Small Villa / Misty Nest */}
+          {/* Small Villa */}
           <article className="villa-card">
             <div className="villa-card-image">
               <img
                 src={smallVillaPhoto}
-                alt="Bedroom of Misty Nest"
+                alt="Bedroom of the Small Villa"
               />
             </div>
 
             <div className="villa-info">
               <span className="villa-type">1 BEDROOM · PRIVATE VILLA</span>
 
-              <h3>Misty Nest</h3>
+              <h3>The Small Villa</h3>
 
               <p>
                 A cosy, private one-bedroom stay for up to
@@ -250,12 +250,12 @@ function HomePage() {
             </div>
           </article>
 
-          {/* Large Villa / Misty Ridge */}
+          {/* Large Villa */}
           <article className="villa-card">
             <div className="villa-card-image">
               <img
                 src={largeVillaPhoto}
-                alt="Bedroom with double beds in Misty Ridge"
+                alt="Bedroom with double beds in the Large Villa"
               />
             </div>
 
@@ -264,7 +264,7 @@ function HomePage() {
                 3 BEDROOMS · BOOKED AS A WHOLE VILLA
               </span>
 
-              <h3>Misty Ridge</h3>
+              <h3>The Large Villa</h3>
 
               <p>
                 A spacious three-bedroom villa for families
@@ -302,7 +302,7 @@ function HomePage() {
               <div className="home-gallery-image">
                 <img
                   src={smallBedroomPhoto}
-                  alt="Garden at Misty Nest"
+                  alt="Garden at the Small Villa"
                 />
               </div>
               <div className="home-gallery-caption">
@@ -315,7 +315,7 @@ function HomePage() {
               <div className="home-gallery-image">
                 <img
                   src={largeLivingRoomPhoto}
-                  alt="Living area in Misty Ridge"
+                  alt="Living area in the Large Villa"
                 />
               </div>
               <div className="home-gallery-caption">

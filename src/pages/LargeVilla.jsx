@@ -1,3 +1,4 @@
+
 import tripleBedroom from "../assets/large villa/triple bed bedroom.jpg";
 import doubleBedroom from "../assets/large villa/double bed bedroom.jpg";
 import openBedroom from "../assets/large villa/open bedroom.jpg";
@@ -14,7 +15,7 @@ import view2 from "../assets/viewpoint/view2.jpg";
 import viewpoint from "../assets/viewpoint/viewpoint.jpg";
 
 const largeVillaWhatsApp = `https://wa.me/94701340039?text=${encodeURIComponent(
-  "Hello Roo Heaven Villas! I'm interested in booking Misty Ridge for up to 10 guests. Could you please share the availability and rates?"
+  "Hello Roo Heaven Villas! I'm interested in booking the Large Villa for up to 10 guests. Could you please share the availability and rates?"
 )}`;
 
 function LargeVilla() {
@@ -37,15 +38,15 @@ function LargeVilla() {
   ];
 
   const galleryImages = [
-    { src: entrance, alt: "Misty Ridge entrance", title: "Villa Entrance" },
-    { src: livingroom1, alt: "Misty Ridge living area", title: "Living Area" },
-    { src: livingroom2, alt: "Misty Ridge interior", title: "Villa Interior" },
-    { src: livingroom3, alt: "Misty Ridge living space", title: "Living Space" },
-    { src: livingroom4, alt: "Misty Ridge interior", title: "Villa Interior 2" },
+    { src: entrance, alt: "Large Villa entrance", title: "Villa Entrance" },
+    { src: livingroom1, alt: "Large Villa living area", title: "Living Area" },
+    { src: livingroom2, alt: "Large Villa interior", title: "Villa Interior" },
+    { src: livingroom3, alt: "Large Villa living space", title: "Living Space" },
+    { src: livingroom4, alt: "Large Villa interior", title: "Villa Interior 2" },
     { src: tripleBedroom, alt: "Bedroom with triple bed", title: "Triple Bedroom" },
     { src: doubleBedroom, alt: "Bedroom with double beds", title: "Double Bedroom" },
     { src: openBedroom, alt: "Open sleeping area", title: "Open Bedroom" },
-    { src: bathroom, alt: "Misty Ridge bathroom", title: "Bathroom" },
+    { src: bathroom, alt: "Large Villa bathroom", title: "Bathroom" },
     { src: swingChair, alt: "Villa swing chair", title: "Swing Chair" },
     {
       src: view1,
@@ -97,7 +98,7 @@ function LargeVilla() {
 
       {/* Introduction */}
       <section className="detail-intro">
-        <p className="eyebrow">MISTY RIDGE</p>
+        <p className="eyebrow">THE LARGE VILLA</p>
         <h2>
           Three bedrooms.
           <br />

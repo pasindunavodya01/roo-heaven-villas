@@ -1,3 +1,4 @@
+
 import bedroom from '../assets/small villa/bedroom.jpg'
 import garden from '../assets/small villa/garden.jpg'
 import livingArea from '../assets/small villa/living area.jpg'
@@ -5,7 +6,7 @@ import view from '../assets/small villa/view.jpg'
 import washroom from '../assets/small villa/washroom.jpg'
 
 const smallVillaWhatsApp = `https://wa.me/94701340039?text=${encodeURIComponent(
-  "Hello Roo Heaven Villas! I'm interested in booking Misty Nest for up to 2 guests. Could you please share the availability and rates?"
+  "Hello Roo Heaven Villas! I'm interested in booking the Small Villa for up to 2 guests. Could you please share the availability and rates?"
 )}`
 
 function SmallVilla() {
@@ -46,7 +47,7 @@ function SmallVilla() {
 
       {/* Introduction */}
       <section className="detail-intro">
-        <p className="eyebrow">MISTY NEST</p>
+        <p className="eyebrow">THE SMALL VILLA</p>
         <h2>
           Your own peaceful corner
           <br />
@@ -128,7 +129,7 @@ function SmallVilla() {
           <p className="eyebrow">A GLIMPSE OF YOUR STAY</p>
           <h2>Villa Gallery</h2>
           <p>
-            Discover the spaces and surroundings of Misty Nest.
+            Discover the spaces and surroundings of our Small Villa.
           </p>
         </div>
 
