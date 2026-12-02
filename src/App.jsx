@@ -1,4 +1,3 @@
-
 import './App.css'
 
 import { useEffect, useState } from 'react'
@@ -16,17 +15,17 @@ import Gallery from './pages/Gallery'
 
 import viewPhoto from './assets/small villa/view.jpg'
 import smallVillaPhoto from './assets/small villa/bedroom.jpg'
-import smallGardenPhoto from './assets/small villa/garden.jpg'
+import smallGardenPhoto from './assets/large villa/triple bed bedroom.jpg'
 import largeVillaPhoto from './assets/large villa/double bed bedroom.jpg'
-import largeLivingRoomPhoto from './assets/large villa/livingroom 1.jpg'
+import largeLivingRoomPhoto from './assets/large villa/open bedroom.jpg'
 import viewpointPhoto from './assets/viewpoint/viewpoint.jpg'
 
 const heroSlides = [
   { image: viewPhoto, label: 'Mountain views' },
-  { image: smallGardenPhoto, label: 'Small Villa garden' },
+  { image: smallGardenPhoto, label: 'Triple Bed Bedroom' },
   { image: largeVillaPhoto, label: 'Large Villa bedroom' },
   { image: viewpointPhoto, label: 'Haputale viewpoint' },
-  { image: largeLivingRoomPhoto, label: 'Large Villa living area' }
+  { image: largeLivingRoomPhoto, label: 'Open Bedroom' }
 ]
 
 // HANDLE NAVIGATION SCROLLING
@@ -243,7 +242,7 @@ function HomePage() {
                 <span>Up to 2 Guests</span>
 
                 <Link to="/small-villa">
-                  Discover Villa ↗
+                  Discover Villa
                 </Link>
               </div>
             </div>
@@ -275,7 +274,7 @@ function HomePage() {
                 <span>Up to 10 Guests · Entire Villa</span>
 
                 <Link to="/large-villa">
-                  Discover Villa ↗
+                  Discover Villa
                 </Link>
               </div>
             </div>

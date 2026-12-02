@@ -1,4 +1,3 @@
-
 function Footer() {
   const whatsappLink = "https://wa.me/94701340039"
   const mapLink = "https://maps.app.goo.gl/GmBsNPYi3XUGmmHd9"
@@ -20,7 +19,7 @@ function Footer() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Find us on Google Maps ↗
+            Find us on Google Maps
           </a>
         </div>
 
@@ -32,7 +31,7 @@ function Footer() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Chat on WhatsApp ↗
+            Chat on WhatsApp
           </a>
         </div>
 

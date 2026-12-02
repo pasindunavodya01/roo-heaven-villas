@@ -1,4 +1,3 @@
-
 function LocationMap() {
   return (
     <section className="location-section" id="location">
@@ -32,7 +31,7 @@ function LocationMap() {
           rel="noopener noreferrer"
           className="map-link"
         >
-          Get Directions ↗
+          Get Directions
         </a>
 
       </div>

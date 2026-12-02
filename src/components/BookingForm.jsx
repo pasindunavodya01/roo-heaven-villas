@@ -1,4 +1,3 @@
-
 import { useState } from 'react'
 
 function BookingForm() {
@@ -174,7 +173,7 @@ Please share the availability and rates. Thank you!
           </div>
 
           <button type="submit" className="primary-button">
-            Send Booking Inquiry ↗
+            Send Booking Inquiry
           </button>
 
           <p className="form-note">
